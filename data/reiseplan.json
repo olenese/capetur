@@ -1,9 +1,9 @@
 [
   {
     "date": "2027-03-17",
-    "title": "Avreise fra København",
-    "where": "CPH ✈ LHR ✈ CPT",
-    "text": "SAS 17:30 til London, så Virgin Atlantic Upper Class 22:30 over natten.",
+    "title": "Avreise fra Oslo",
+    "where": "OSL ✈ CPH ✈ LHR ✈ CPT",
+    "text": "Fra Gardermoen til København, SAS 17:30 videre til London, så Virgin Atlantic Upper Class 22:30 over natten.",
     "tags": [
       "Fly"
     ]
@@ -182,9 +182,9 @@
   },
   {
     "date": "2027-04-08",
-    "title": "Hjemme i København",
-    "where": "LHR ✈ AMS ✈ CPH",
-    "text": "Via London og Amsterdam, lander 14:00.",
+    "title": "Hjemme i Oslo",
+    "where": "LHR ✈ AMS ✈ CPH ✈ OSL",
+    "text": "Via London, Amsterdam og København, hjem til Gardermoen.",
     "tags": [
       "Fly"
     ]
