@@ -1,0 +1,27 @@
+[
+  { "id": "taffelberget", "category": "Natur & tur", "emoji": "⛰️", "title": "Toppen av Taffelberget", "note": "Taubane eller Platteklip Gorge" },
+  { "id": "lions-head", "category": "Natur & tur", "emoji": "🌅", "title": "Lion's Head i soloppgang", "note": "Ta med hodelykt og kaffe" },
+  { "id": "kirstenbosch", "category": "Natur & tur", "emoji": "🌿", "title": "Kirstenbosch og Boomslang", "note": "Sjekk søndagskonsertene ved solnedgang" },
+  { "id": "cape-point", "category": "Natur & tur", "emoji": "🧭", "title": "Cape Point og Kapp det gode håp" },
+  { "id": "paraglide", "category": "Natur & tur", "emoji": "🪂", "title": "Tandem-paraglider fra Signal Hill", "note": "Lander på Camps Bay-stranda" },
+
+  { "id": "boulders", "category": "Strand & hav", "emoji": "🐧", "title": "Pingvinene på Boulders Beach" },
+  { "id": "camps-bay", "category": "Strand & hav", "emoji": "🏖️", "title": "Solnedgang i Camps Bay" },
+  { "id": "kalk-bay", "category": "Strand & hav", "emoji": "🐟", "title": "Fish & chips i Kalk Bay", "note": "Og en tur innom bruktbutikkene" },
+  { "id": "muizenberg", "category": "Strand & hav", "emoji": "🏄", "title": "Surfetime i Muizenberg", "note": "De fargerike badehusene" },
+  { "id": "chapmans", "category": "Strand & hav", "emoji": "🚗", "title": "Kjøre Chapman's Peak Drive" },
+
+  { "id": "franschhoek", "category": "Mat & vin", "emoji": "🍷", "title": "Franschhoek Wine Tram" },
+  { "id": "babylonstoren", "category": "Mat & vin", "emoji": "🍐", "title": "Lunsj på Babylonstoren" },
+  { "id": "fine-dining", "category": "Mat & vin", "emoji": "🥂", "title": "Én skikkelig fine dining-kveld", "note": "Book tidlig" },
+  { "id": "biscuit-mill", "category": "Mat & vin", "emoji": "🧺", "title": "Neighbourgoods Market", "note": "Old Biscuit Mill, lørdager" },
+  { "id": "braai", "category": "Mat & vin", "emoji": "🔥", "title": "Ekte braai" },
+
+  { "id": "bo-kaap", "category": "Kultur", "emoji": "🎨", "title": "Bo-Kaap og Cape Malay-matkurs" },
+  { "id": "robben-island", "category": "Kultur", "emoji": "⛴️", "title": "Robben Island", "note": "Book billetter i forkant" },
+  { "id": "zeitz", "category": "Kultur", "emoji": "🖼️", "title": "Zeitz MOCAA", "note": "Kunstmuseet i den gamle kornsiloen" },
+
+  { "id": "piknik", "category": "Romantikk", "emoji": "🧺", "title": "Solnedgangspiknik på Signal Hill" },
+  { "id": "seilbat", "category": "Romantikk", "emoji": "⛵", "title": "Seiltur i solnedgang fra Waterfront" },
+  { "id": "spa", "category": "Romantikk", "emoji": "💆", "title": "Spadag for to" }
+]
