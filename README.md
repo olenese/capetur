@@ -35,7 +35,7 @@ Ikke skriv noe annet om hemmelige dager i repoet før de skal avsløres – alt 
 
 **Idébank** – `id` må være unik. Avkrysning lagres i nettleseren (localStorage), per enhet. Sett `"done": true` i JSON for å krysse av for alle.
 
-**Dagbok** – legg bilder i `assets/img/` (gjerne komprimert til ~1600 px bredde) og et innlegg i `data/dagbok.json` som i eksempelfila. Tom linje i `text` gir nytt avsnitt.
+**Dagbok** – genereres automatisk fra det private repoet `capetur-bilder` (bilder krympes og GPS fjernes). Ikke rediger `data/dagbok.json` eller `bilder/` for hånd – de overskrives.
 
 ## Publisere på GitHub Pages
 

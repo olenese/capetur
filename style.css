@@ -172,7 +172,7 @@ a { color: inherit; }
 .entry h3 { font-family: var(--serif); font-weight: 400; font-size: 1.8rem; margin: .1rem 0 .4rem; }
 .entry .body p { margin: 0 0 .8rem; max-width: 65ch; }
 .photos { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: .6rem; }
-.photos img { width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 12px; cursor: zoom-in; }
+.photos img { width: 100%; height: auto; aspect-ratio: 4/3; object-fit: cover; border-radius: 12px; cursor: zoom-in; }
 .empty {
   text-align: center; padding: 3.5rem 1rem; border: 2px dashed rgba(90,42,79,.18); border-radius: var(--radius);
   color: var(--muted);

@@ -129,12 +129,15 @@
     }
     $("#journal").innerHTML = entries.map((e) => {
       const d = new Date(e.date + "T12:00:00");
-      const paras = String(e.text || "").split(/\n\s*\n/).map((p) => `<p>${esc(p)}</p>`).join("");
-      const photos = (e.photos || []).map((src) =>
-        `<img src="${esc(src)}" alt="${esc(e.title)}" loading="lazy">`).join("");
+      const paras = String(e.text || "").split(/\n\s*\n/).filter(Boolean).map((p) => `<p>${esc(p)}</p>`).join("");
+      const photos = (e.photos || []).map((p) => {
+        const o = typeof p === "string" ? { src: p, thumb: p } : p;
+        const dim = o.w ? ` width="${o.w}" height="${o.h}"` : "";
+        return `<img src="${esc(o.thumb || o.src)}" data-full="${esc(o.src)}"${dim} alt="${esc(e.title || "")}" loading="lazy">`;
+      }).join("");
       return `<article class="entry">
         <div><time datetime="${esc(e.date)}">${d.getDate()}. ${MONTHS[d.getMonth()]} ${d.getFullYear()}</time>
-        <h3>${esc(e.title)}</h3><div class="body">${paras}</div></div>
+        ${e.title ? `<h3>${esc(e.title)}</h3>` : ""}<div class="body">${paras}</div></div>
         ${photos ? `<div class="photos">${photos}</div>` : ""}
       </article>`;
     }).join("");
@@ -143,7 +146,7 @@
       if (e.target.tagName !== "IMG") return;
       const lb = document.createElement("div");
       lb.className = "lightbox";
-      lb.innerHTML = `<img src="${e.target.src}" alt="">`;
+      lb.innerHTML = `<img src="${esc(e.target.dataset.full || e.target.src)}" alt="">`;
       lb.onclick = () => lb.remove();
       document.body.appendChild(lb);
     });
