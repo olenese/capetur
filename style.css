@@ -28,14 +28,16 @@ a { color: inherit; }
 
 /* ---------- Hero ---------- */
 .hero {
+  --land: clamp(170px, min(45vh, 32vw), 460px);
   position: relative;
   min-height: 100svh;
+  background: linear-gradient(#2a1b3d 0%, #5a2a4f 30%, #8e3b5e 52%, #e8775a 78%, #f7c37a 100%);
   display: flex;
   flex-direction: column;
   color: #fff;
   overflow: hidden;
 }
-.hero-art { position: absolute; inset: 0; width: 100%; height: 100%; }
+.hero-art { position: absolute; left: 0; right: 0; bottom: 0; width: 100%; height: var(--land); }
 .sun { animation: sink 14s ease-in-out infinite alternate; }
 @keyframes sink { from { transform: translateY(-30px); } to { transform: translateY(10px); } }
 .shimmer line { animation: shimmer 3s ease-in-out infinite; }
@@ -59,7 +61,7 @@ a { color: inherit; }
 .hero-text {
   position: relative; z-index: 2;
   margin: auto; text-align: center;
-  padding: 0 1rem 26vh;
+  padding: 1rem 1rem calc(var(--land) * .75);
 }
 .kicker { letter-spacing: .3em; text-transform: uppercase; font-size: .8rem; opacity: .85; margin: 0; }
 .hero h1 {
@@ -147,6 +149,7 @@ a { color: inherit; }
 
 .ideas { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1rem; }
 .idea {
+  -webkit-tap-highlight-color: transparent;
   background: #fff; border-radius: var(--radius); padding: 1.1rem 1.2rem;
   display: flex; gap: .9rem; align-items: flex-start; cursor: pointer;
   transition: transform .15s ease, box-shadow .15s ease, opacity .2s;
@@ -189,10 +192,44 @@ a { color: inherit; }
 .footer { text-align: center; padding: 3rem 1rem; background: var(--night); color: rgba(255,255,255,.6); font-size: .9rem; }
 
 @media (max-width: 600px) {
-  .links a { margin-left: .9rem; font-size: .85rem; }
+  .hero { --land: 170px; }
+  /* Vis Devil's Peak, solnedgangen og enden av platået på smale skjermer */
+  .hero-art { width: 907px; right: auto; left: calc(50% - 560px); }
+  .nav { padding: 1rem 1.1rem; }
+  .brand { font-size: 1.1rem; }
+  .links a { margin-left: .8rem; font-size: .85rem; }
+  .hero-text { padding-bottom: 150px; }
+  .countdown { gap: .45rem; flex-wrap: nowrap; }
+  .countdown .unit { min-width: 0; flex: 1 1 0; max-width: 76px; padding: .55rem .3rem; border-radius: 12px; }
+  .countdown .num { font-size: 1.55rem; }
+  .countdown .lbl { font-size: .62rem; letter-spacing: .08em; }
+  .countdown .msg { font-size: 1.15rem; }
+  .dates { font-size: 1rem; }
+
+  .section-head { margin-bottom: 1.8rem; }
   .timeline::before { left: 50px; }
   .day { grid-template-columns: 40px 1fr; gap: 1.3rem; }
+  .day-card { padding: .9rem 1rem; }
   .day-card::before { left: -16px; }
+  .day-card h3 { font-size: 1.12rem; }
+  .day-card p { font-size: .93rem; }
+
+  .filters { gap: .4rem; }
+  .filters button { padding: .35rem .8rem; font-size: .84rem; }
+  .progress { flex-basis: 100%; margin: .3rem 0 0; }
+  .ideas { grid-template-columns: 1fr; gap: .7rem; }
+  .idea { padding: .9rem 1rem; }
+  .idea:hover { transform: none; }
+
+  .entry h3 { font-size: 1.5rem; }
+  .photos { grid-template-columns: repeat(2, 1fr); gap: .4rem; }
+  .photos img:only-child { grid-column: 1 / -1; }
+  .photos img { border-radius: 10px; }
+  .lightbox { padding: .5rem; }
+}
+@media (max-width: 360px) {
+  .links a { margin-left: .6rem; font-size: .8rem; }
+  .brand span { display: none; }
 }
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; scroll-behavior: auto !important; }
