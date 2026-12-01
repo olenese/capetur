@@ -1,6 +1,6 @@
 # capetur.no
 
-Statisk nettside for Cape Town-turen 17. mars – 7. april 2027. Ren HTML/CSS/JS, ingen byggesteg.
+Statisk nettside for Cape Town-turen 17. mars – 8. april 2027. Ren HTML/CSS/JS, ingen byggesteg.
 
 ## Struktur
 

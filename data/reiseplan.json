@@ -1,23 +1,192 @@
 [
-  { "date": "2027-03-17", "title": "Avreise fra København", "where": "CPH ✈", "text": "SAS Business. Champagne i lounge, så nattfly sørover.", "tags": ["Fly"] },
-  { "date": "2027-03-18", "title": "Ankomst Cape Town", "where": "Cape Town · 1 natt", "text": "Uber til hotellet, rusle langs V&A Waterfront og Sea Point Promenade. Innom Woolworths Food for glutenfri snacks til bilturen.", "tags": ["Fly", "Rolig"] },
-  { "date": "2027-03-19", "title": "Clarence Drive til Hermanus", "where": "Hermanus · 2 netter", "text": "Hent leiebilen og kjør kystveien R44 via Betty's Bay og pingvinene på Stony Point.", "tags": ["Roadtrip"] },
-  { "date": "2027-03-20", "title": "Hermanus", "where": "Hermanus", "text": "Klippestien langs havet, morgenjogg og vingårdene i Hemel-en-Aarde Valley.", "tags": ["Tur", "Vin"] },
-  { "date": "2027-03-21", "title": "Østover til Garden Route", "where": "Garden Route · 3 netter", "text": "Lang kjøredag på N2 (ca. 4,5 timer). Lunsjstopp i Swellendam eller Mossel Bay.", "tags": ["Roadtrip"] },
-  { "date": "2027-03-22", "title": "Knysna", "where": "Knysna", "text": "Lagunen, utsikten fra Knysna Heads og fersk sjømat.", "tags": ["Mat", "Natur"] },
-  { "date": "2027-03-23", "title": "Robberg Nature Reserve", "where": "Plettenberg Bay", "text": "Halvøya rundt til fots – seler, delfiner og bratte klipper.", "tags": ["Tur"] },
-  { "date": "2027-03-24", "secret": true, "teaser": "Ole har planlagt noe. Mer får du ikke vite." },
-  { "date": "2027-03-25", "secret": true },
-  { "date": "2027-03-26", "secret": true },
-  { "date": "2027-03-27", "title": "Påskehelg i Cape Town", "where": "Cape Town · AirBnB · 5 netter", "text": "Fast base i Sea Point, Green Point eller Gardens. Vaskemaskin, kjøkken og ingen pakking. Helgefrokost på Oranjezicht City Farm Market.", "tags": ["Rolig", "Mat"] },
-  { "date": "2027-03-28", "title": "Kirstenbosch", "where": "Kirstenbosch", "text": "Piknik i botanisk hage – og søndagskonsert på plenen hvis det er en (sjekk programmet).", "tags": ["Natur"] },
-  { "date": "2027-03-29", "title": "Constantia Wine Route", "where": "Constantia", "text": "Groot Constantia og Beau Constantia, ca. 25 min med Uber.", "tags": ["Vin"] },
-  { "date": "2027-03-30", "title": "Taffelberget", "where": "Table Mountain", "text": "Tidlig opp Platteklip Gorge, taubanen ned. Bytt dag hvis det blåser – første klare morgen gjelder.", "tags": ["Tur"] },
-  { "date": "2027-03-31", "title": "Til Franschhoek", "where": "Franschhoek · 3 netter", "text": "Transfer til boutiquehotell i gåavstand til hovedgaten.", "tags": ["Vin"] },
-  { "date": "2027-04-01", "title": "Franschhoek Wine Tram", "where": "Franschhoek", "text": "Hop-on/hop-off mellom vingårdene. Lunsj booket på Boschendal eller Babylonstoren.", "tags": ["Vin", "Mat"] },
-  { "date": "2027-04-02", "title": "Stellenbosch", "where": "Stellenbosch", "text": "Eikekledde gater og en vingård som Delaire Graff eller Tokara.", "tags": ["Vin"] },
-  { "date": "2027-04-03", "title": "Tilbake til Cape Town", "where": "Cape Town · 4 netter", "text": "Siste innspurt. Lion's Head i soloppgang eller solnedgang en klar dag.", "tags": ["Tur"] },
-  { "date": "2027-04-04", "title": "Kapphalvøya", "where": "Chapman's Peak · Boulders · Cape Point", "text": "Sjåfør eller leiebil for en dag: Chapman's Peak Drive, pingvinene på Boulders Beach, Cape Point og lunsj i Kalk Bay.", "tags": ["Roadtrip"] },
-  { "date": "2027-04-05", "title": "Robben Island", "where": "V&A Waterfront", "text": "Book billetter på nett i god tid.", "tags": ["Kultur"] },
-  { "date": "2027-04-07", "title": "Hjemreise", "where": "CPT ✈ AMS", "text": "Siste formiddag i sola, så hjem via Amsterdam.", "tags": ["Fly"] }
+  {
+    "date": "2027-03-17",
+    "title": "Avreise fra København",
+    "where": "CPH ✈ LHR ✈ CPT",
+    "text": "SAS 17:30 til London, så Virgin Atlantic Upper Class 22:30 over natten.",
+    "tags": [
+      "Fly"
+    ]
+  },
+  {
+    "date": "2027-03-18",
+    "title": "Ankomst Cape Town",
+    "where": "Cape Town · 1 natt",
+    "text": "Lander 12:05. Uber til hotellet, rusle langs V&A Waterfront og Sea Point Promenade. Innom Woolworths Food for glutenfri snacks til bilturen.",
+    "tags": [
+      "Fly",
+      "Rolig"
+    ]
+  },
+  {
+    "date": "2027-03-19",
+    "title": "Clarence Drive til Hermanus",
+    "where": "Hermanus · 2 netter",
+    "text": "Hent leiebilen og kjør kystveien R44 via Betty's Bay og pingvinene på Stony Point.",
+    "tags": [
+      "Roadtrip"
+    ]
+  },
+  {
+    "date": "2027-03-20",
+    "title": "Hermanus",
+    "where": "Hermanus",
+    "text": "Klippestien langs havet, morgenjogg og vingårdene i Hemel-en-Aarde Valley.",
+    "tags": [
+      "Tur",
+      "Vin"
+    ]
+  },
+  {
+    "date": "2027-03-21",
+    "title": "Østover til Garden Route",
+    "where": "Garden Route · 3 netter",
+    "text": "Lang kjøredag på N2 (ca. 4,5 timer). Lunsjstopp i Swellendam eller Mossel Bay.",
+    "tags": [
+      "Roadtrip"
+    ]
+  },
+  {
+    "date": "2027-03-22",
+    "title": "Knysna",
+    "where": "Knysna",
+    "text": "Lagunen, utsikten fra Knysna Heads og fersk sjømat.",
+    "tags": [
+      "Mat",
+      "Natur"
+    ]
+  },
+  {
+    "date": "2027-03-23",
+    "title": "Robberg Nature Reserve",
+    "where": "Plettenberg Bay",
+    "text": "Halvøya rundt til fots – seler, delfiner og bratte klipper.",
+    "tags": [
+      "Tur"
+    ]
+  },
+  {
+    "date": "2027-03-24",
+    "secret": true,
+    "teaser": "Ole har planlagt noe. Mer får du ikke vite."
+  },
+  {
+    "date": "2027-03-25",
+    "secret": true
+  },
+  {
+    "date": "2027-03-26",
+    "secret": true
+  },
+  {
+    "date": "2027-03-27",
+    "title": "Påskehelg i Cape Town",
+    "where": "Cape Town · AirBnB · 5 netter",
+    "text": "Fast base i Sea Point, Green Point eller Gardens. Vaskemaskin, kjøkken og ingen pakking. Helgefrokost på Oranjezicht City Farm Market.",
+    "tags": [
+      "Rolig",
+      "Mat"
+    ]
+  },
+  {
+    "date": "2027-03-28",
+    "title": "Kirstenbosch",
+    "where": "Kirstenbosch",
+    "text": "Piknik i botanisk hage – og søndagskonsert på plenen hvis det er en (sjekk programmet).",
+    "tags": [
+      "Natur"
+    ]
+  },
+  {
+    "date": "2027-03-29",
+    "title": "Constantia Wine Route",
+    "where": "Constantia",
+    "text": "Groot Constantia og Beau Constantia, ca. 25 min med Uber.",
+    "tags": [
+      "Vin"
+    ]
+  },
+  {
+    "date": "2027-03-30",
+    "title": "Taffelberget",
+    "where": "Table Mountain",
+    "text": "Tidlig opp Platteklip Gorge, taubanen ned. Bytt dag hvis det blåser – første klare morgen gjelder.",
+    "tags": [
+      "Tur"
+    ]
+  },
+  {
+    "date": "2027-03-31",
+    "title": "Til Franschhoek",
+    "where": "Franschhoek · 3 netter",
+    "text": "Transfer til boutiquehotell i gåavstand til hovedgaten.",
+    "tags": [
+      "Vin"
+    ]
+  },
+  {
+    "date": "2027-04-01",
+    "title": "Franschhoek Wine Tram",
+    "where": "Franschhoek",
+    "text": "Hop-on/hop-off mellom vingårdene. Lunsj booket på Boschendal eller Babylonstoren.",
+    "tags": [
+      "Vin",
+      "Mat"
+    ]
+  },
+  {
+    "date": "2027-04-02",
+    "title": "Stellenbosch",
+    "where": "Stellenbosch",
+    "text": "Eikekledde gater og en vingård som Delaire Graff eller Tokara.",
+    "tags": [
+      "Vin"
+    ]
+  },
+  {
+    "date": "2027-04-03",
+    "title": "Tilbake til Cape Town",
+    "where": "Cape Town · 4 netter",
+    "text": "Siste innspurt. Lion's Head i soloppgang eller solnedgang en klar dag.",
+    "tags": [
+      "Tur"
+    ]
+  },
+  {
+    "date": "2027-04-04",
+    "title": "Kapphalvøya",
+    "where": "Chapman's Peak · Boulders · Cape Point",
+    "text": "Sjåfør eller leiebil for en dag: Chapman's Peak Drive, pingvinene på Boulders Beach, Cape Point og lunsj i Kalk Bay.",
+    "tags": [
+      "Roadtrip"
+    ]
+  },
+  {
+    "date": "2027-04-05",
+    "title": "Robben Island",
+    "where": "V&A Waterfront",
+    "text": "Book billetter på nett i god tid.",
+    "tags": [
+      "Kultur"
+    ]
+  },
+  {
+    "date": "2027-04-07",
+    "title": "Siste dag i Cape Town",
+    "where": "CPT ✈ 20:00",
+    "text": "En hel dag til – sen utsjekk, lunsj ved havet og solnedgang før kveldsflyet med Virgin til London.",
+    "tags": [
+      "Fly",
+      "Rolig"
+    ]
+  },
+  {
+    "date": "2027-04-08",
+    "title": "Hjemme i København",
+    "where": "LHR ✈ AMS ✈ CPH",
+    "text": "Via London og Amsterdam, lander 14:00.",
+    "tags": [
+      "Fly"
+    ]
+  }
 ]

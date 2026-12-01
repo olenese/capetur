@@ -1,7 +1,7 @@
 /* capetur.no – all innhold ligger i /data/*.json */
 (() => {
-  const TRIP_START = new Date("2027-03-17T00:00:00+01:00");
-  const TRIP_END = new Date("2027-04-07T23:59:59+02:00");
+  const TRIP_START = new Date("2027-03-17T17:30:00+01:00");
+  const TRIP_END = new Date("2027-04-08T14:00:00+02:00");
   const MONTHS = ["jan", "feb", "mar", "apr", "mai", "jun", "jul", "aug", "sep", "okt", "nov", "des"];
   const WEEKDAYS = ["søn", "man", "tir", "ons", "tor", "fre", "lør"];
 
@@ -18,8 +18,8 @@
     const el = $("#countdown");
     const now = new Date();
     if (now >= TRIP_START && now <= TRIP_END) {
-      const day = Math.floor((now - TRIP_START) / 864e5) + 1;
-      el.innerHTML = `<span class="msg">Dag ${day} av 22 – vi er her! ☀️</span>`;
+      const day = Math.floor((now - new Date(2027, 2, 17)) / 864e5) + 1;
+      el.innerHTML = `<span class="msg">Dag ${day} av 23 – vi er her! ☀️</span>`;
       return;
     }
     if (now > TRIP_END) {
@@ -42,7 +42,7 @@
     const todayIso = isoDate(new Date());
     const out = [];
 
-    for (let d = new Date(2027, 2, 17); d <= new Date(2027, 3, 7); d.setDate(d.getDate() + 1)) {
+    for (let d = new Date(2027, 2, 17); d <= new Date(2027, 3, 8); d.setDate(d.getDate() + 1)) {
       const iso = isoDate(d);
       const item = byDate[iso] || {};
       const classes = ["day"];
